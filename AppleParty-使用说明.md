@@ -29,7 +29,7 @@ Welcome to the AppleParty wiki!
 #### 3.2.1 批量上传内购买项目和商店素材
 点击“我的 App”，显示帐号所有的App，可以操作内购买项目管理和商店素材管理。
 
-![AppleParty-06.png](https://p6-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/afe2b079a39541299b073c7df0d86b1b~tplv-k3u1fbpfcp-watermark.image?)
+![AppleParty-06.png](https://p1-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/afe2b079a39541299b073c7df0d86b1b~tplv-k3u1fbpfcp-watermark.image?)
 
 点击内购管理，显示当前已有的内购品项列表:
 
@@ -80,4 +80,4 @@ Welcome to the AppleParty wiki!
 
 二维码功能也是一个工作中的小痛点。
 
-![AppleParty-14.png](https://p6-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/2fec93fb9f0242f48f9e40a14d423980~tplv-k3u1fbpfcp-watermark.image?)
+![AppleParty-14.png](https://p1-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/2fec93fb9f0242f48f9e40a14d423980~tplv-k3u1fbpfcp-watermark.image?)
