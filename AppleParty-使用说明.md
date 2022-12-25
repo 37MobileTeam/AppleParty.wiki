@@ -41,22 +41,23 @@ Welcome to the AppleParty wiki!
 * 导出品项 ID：导出品项productID和内购品项id的对应表
 * 下载表格示例：批量创建内购品项的示例 Excel 表格
 
+表格格式更新，删除无法字段，支持多种本地化语言：
+![AppStoreConnectAPI-05](https://user-images.githubusercontent.com/11418363/209473406-fdce9b6b-91e7-4c86-8041-3ceebf6842eb.png)
 
-点击 “导入表格”，可选择excel表进行导入，然后会显示导入的品项明细表。
+支持多种本地化语言，通过在表格最后的列增加，本地化语言标识，每种语言增加2列，分别对应本地化的名字和描述。
+![AppStoreConnectAPI-06](https://user-images.githubusercontent.com/11418363/209473415-5e14e0f3-8cf9-498a-9355-9104c1d39114.png)
 
-![AppleParty-08.png](https://p1-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/dab84bd07ad14648bc92e104345e29ed~tplv-k3u1fbpfcp-watermark.image?)
+内购列表更新支持不同的价格国家地区的价格显示：
+![AppStoreConnectAPI-07](https://user-images.githubusercontent.com/11418363/209473423-adb48f1c-80eb-4906-81bc-b6fa808e215b.png)
 
-> 如上图所示，列表1和2是自定义的送审截图，所以需要点击右下角的“上传截图”选定。
 
-“提交”后，会显示下面的界面，如未设置专用密码，首次需要设置，或者点击右下角“设置特殊密码”重新设置。
+导入表格后，首次需要设置 API 密钥：
+![AppStoreConnectAPI-08](https://user-images.githubusercontent.com/11418363/209473425-20fd6b39-a4fa-47bf-9900-b9df4f1238bb.png)
 
-![AppleParty-09.png](https://p1-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/aa1ec8e43cdd4eb3adc332174b722d1c~tplv-k3u1fbpfcp-watermark.image?)
+> 密钥获取，参考本文：[使用 App Store Connect API 批量创建内购商品 - 掘金](https://juejin.cn/post/7181099247956131896)。
 
-> 专用密码的生成参考文档：[使用 App 专用密码 - Apple 支持 (中国)](https://support.apple.com/zh-cn/HT204397)
-
-上传失败时，查看 ERROR 内容就是错误内容：
-
-![AppleParty-10.png](https://p3-juejin.byteimg.com/tos-cn-i-k3u1fbpfcp/85d955377e8d4fcabafc214a5936c015~tplv-k3u1fbpfcp-watermark.image?)
+提交后，会自动执行上传，如果存在的商品会更新内容，成功时：
+![AppStoreConnectAPI-09](https://user-images.githubusercontent.com/11418363/209473431-3ad570e3-c638-4021-8b37-7a6e6435eb82.png)
 
 
 **批量素材上传**
